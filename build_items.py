@@ -66,45 +66,45 @@ shoebill-cup|ハシビロコウのコップ||||
 koami-frog|小網神社のカエルのお守り|||https://www.koamijinja.or.jp/|
 danboard|ダンボーのフィギュア||||
 rutile-quartz|ルチルの水晶玉||||
-blueair-3250i|ブルーエア 空気清浄機 Blue Max 3250i|||https://www.amazon.co.jp/dp/B08KPHZWHL|
-tapo-l530e|TP-Link Tapo スマート電球 L530E|||https://www.amazon.co.jp/dp/B092ZJKSGR|
-oral-b-io9|オーラルB 電動歯ブラシ iO9|||https://www.amazon.co.jp/dp/B0BDFVQQDK|
-staub-gohan|ストウブ ラ ココット de GOHAN S|||https://www.amazon.co.jp/dp/B001J6N1VY|
-sutto-pan|四角いフライパン sutto|||https://www.amazon.co.jp/dp/B08F9RCD9G|
-kai-measuring-cup|貝印 計量カップ 600ml|||https://www.amazon.co.jp/dp/B08KVS6D3G|
-rice-container|冷蔵庫に入る密閉米びつ|||https://www.amazon.co.jp/dp/B0D8B713FH|
-uciy-hanging-storage|Uciy 吊り下げ収納|||https://www.amazon.co.jp/dp/B0888Q4KQ2|
-adidas-advancourt|アディダス アドバンコート|||https://www.amazon.co.jp/dp/B0919P1DTM|
-tnf-etip-glove|ノースフェイス イーチップグローブ|||https://www.amazon.co.jp/dp/B0C7CNT5GW|
-gregory-sacoche|グレゴリー クラシックサコッシュM|||https://www.amazon.co.jp/dp/B07FD13SYW|
-nanga-eco-bag|ナンガ ポケッタブルエコバッグ|||https://www.amazon.co.jp/dp/B09G9WJVFV|
-clipa-2|Clipa 2 バッグハンガー|||https://www.amazon.co.jp/dp/B01H19WHPI|
-kizawa-umbrella|KIZAWA カーボン折りたたみ傘|||https://www.amazon.co.jp/dp/B099DWHZNG|
-ogawa-parasol|小川 innovator 日傘|||https://www.amazon.co.jp/dp/B0842YPC4C|
-attack-zero|アタックZERO ドラム式専用|||https://www.amazon.co.jp/dp/B0GM6R2W5Q|
-iroka-softener|IROKA 柔軟剤 ネイキッドリリー|||https://www.amazon.co.jp/dp/B0915NGD2J|
-wetty-oshibori|和光堂 ウエッティー ポケット|||https://www.amazon.co.jp/dp/B000FQUI6K|
-bulldog-razor|ブルドッグ 5枚刃 バンブーホルダー|||https://www.amazon.co.jp/dp/B07VL5TF8Z|
-panasonic-nose-trimmer|パナソニック エチケットカッター ER-GN70|||https://www.amazon.co.jp/dp/B07FFGYWJ6|
-vaseline|ヴァセリン オリジナル ピュアスキンジェリー|||https://www.amazon.co.jp/dp/B003ZX6SR8|
-hatomugi-lotion|麗白 ハトムギ化粧水|||https://www.amazon.co.jp/dp/B01KNF2ZPE|
-kassa|台湾檜のかっさ板|||https://www.amazon.co.jp/dp/B01G3IBON4|
-sennen-kyu|せんねん灸 太陽|||https://www.amazon.co.jp/dp/B019QNC428|
-hyakudoku-kudashi|百毒下し|||https://www.amazon.co.jp/dp/B00F4MRLLU|
-wajima-salt|能登 わじまの海塩|||https://www.amazon.co.jp/dp/B007ONC9R8|
-breitsamer-honey|ブライトザマー アカシアハニー|||https://www.amazon.co.jp/dp/B00BBVWLH2|
-fukuren-soymilk|ふくれん 無調整豆乳|||https://www.amazon.co.jp/dp/B08YPGTF2W|
-chiran-tea|ちらん茶畑午後3時|||https://www.amazon.co.jp/dp/B008OCMUI6|
-iska-cooler|イスカ コンパクトクーラーバッグ L|||https://www.amazon.co.jp/dp/B0925TX16C|
-ti-tongs|Boundless Voyage チタントング|||https://www.amazon.co.jp/dp/B087QFXJJ8|
-epi-sierra-cup|EPI フォールディングチタン シェラカップ|||https://www.amazon.co.jp/dp/B008BBVOIC|
-helinox-ground-chair|ヘリノックス グラウンドチェア|||https://www.amazon.co.jp/dp/B079LRSRRV|
-whatnot-chair|WHATNOT 折りたたみチェア|||https://www.amazon.co.jp/dp/B07Q4CRG1F|
-geertop-mat|GEERTOP シリコナイジングマット|||https://www.amazon.co.jp/dp/B01E0TDH10|
-ogawa-fire-blanket|ogawa ファイアプルーフブランケット|||https://www.amazon.co.jp/dp/B09QZ29ZYH|
-opinel-8|オピネル #8|||https://www.amazon.co.jp/dp/B00EV7LJ2Q|
-mora-companion|モーラ・ナイフ Companion MG|||https://www.amazon.co.jp/dp/B004ZAIXSC|
-sean-tissue-case|ひつじのショーンのティッシュケース|||https://www.amazon.co.jp/dp/B072BY22D7|
+blueair-3250i|ブルーエア 空気清浄機 Blue Max 3250i|||https://www.amazon.co.jp/dp/B08KPHZWHL?tag=lasikkentouka-22|
+tapo-l530e|TP-Link Tapo スマート電球 L530E|||https://www.amazon.co.jp/dp/B092ZJKSGR?tag=lasikkentouka-22|
+oral-b-io9|オーラルB 電動歯ブラシ iO9|||https://www.amazon.co.jp/dp/B0BDFVQQDK?tag=lasikkentouka-22|
+staub-gohan|ストウブ ラ ココット de GOHAN S|||https://www.amazon.co.jp/dp/B001J6N1VY?tag=lasikkentouka-22|
+sutto-pan|四角いフライパン sutto|||https://www.amazon.co.jp/dp/B08F9RCD9G?tag=lasikkentouka-22|
+kai-measuring-cup|貝印 計量カップ 600ml|||https://www.amazon.co.jp/dp/B08KVS6D3G?tag=lasikkentouka-22|
+rice-container|冷蔵庫に入る密閉米びつ|||https://www.amazon.co.jp/dp/B0D8B713FH?tag=lasikkentouka-22|
+uciy-hanging-storage|Uciy 吊り下げ収納|||https://www.amazon.co.jp/dp/B0888Q4KQ2?tag=lasikkentouka-22|
+adidas-advancourt|アディダス アドバンコート|||https://www.amazon.co.jp/dp/B0919P1DTM?tag=lasikkentouka-22|
+tnf-etip-glove|ノースフェイス イーチップグローブ|||https://www.amazon.co.jp/dp/B0C7CNT5GW?tag=lasikkentouka-22|
+gregory-sacoche|グレゴリー クラシックサコッシュM|||https://www.amazon.co.jp/dp/B07FD13SYW?tag=lasikkentouka-22|
+nanga-eco-bag|ナンガ ポケッタブルエコバッグ|||https://www.amazon.co.jp/dp/B09G9WJVFV?tag=lasikkentouka-22|
+clipa-2|Clipa 2 バッグハンガー|||https://www.amazon.co.jp/dp/B01H19WHPI?tag=lasikkentouka-22|
+kizawa-umbrella|KIZAWA カーボン折りたたみ傘|||https://www.amazon.co.jp/dp/B099DWHZNG?tag=lasikkentouka-22|
+ogawa-parasol|小川 innovator 日傘|||https://www.amazon.co.jp/dp/B0842YPC4C?tag=lasikkentouka-22|
+attack-zero|アタックZERO ドラム式専用|||https://www.amazon.co.jp/dp/B0GM6R2W5Q?tag=lasikkentouka-22|
+iroka-softener|IROKA 柔軟剤 ネイキッドリリー|||https://www.amazon.co.jp/dp/B0915NGD2J?tag=lasikkentouka-22|
+wetty-oshibori|和光堂 ウエッティー ポケット|||https://www.amazon.co.jp/dp/B000FQUI6K?tag=lasikkentouka-22|
+bulldog-razor|ブルドッグ 5枚刃 バンブーホルダー|||https://www.amazon.co.jp/dp/B07VL5TF8Z?tag=lasikkentouka-22|
+panasonic-nose-trimmer|パナソニック エチケットカッター ER-GN70|||https://www.amazon.co.jp/dp/B07FFGYWJ6?tag=lasikkentouka-22|
+vaseline|ヴァセリン オリジナル ピュアスキンジェリー|||https://www.amazon.co.jp/dp/B003ZX6SR8?tag=lasikkentouka-22|
+hatomugi-lotion|麗白 ハトムギ化粧水|||https://www.amazon.co.jp/dp/B01KNF2ZPE?tag=lasikkentouka-22|
+kassa|台湾檜のかっさ板|||https://www.amazon.co.jp/dp/B01G3IBON4?tag=lasikkentouka-22|
+sennen-kyu|せんねん灸 太陽|||https://www.amazon.co.jp/dp/B019QNC428?tag=lasikkentouka-22|
+hyakudoku-kudashi|百毒下し|||https://www.amazon.co.jp/dp/B00F4MRLLU?tag=lasikkentouka-22|
+wajima-salt|能登 わじまの海塩|||https://www.amazon.co.jp/dp/B007ONC9R8?tag=lasikkentouka-22|
+breitsamer-honey|ブライトザマー アカシアハニー|||https://www.amazon.co.jp/dp/B00BBVWLH2?tag=lasikkentouka-22|
+fukuren-soymilk|ふくれん 無調整豆乳|||https://www.amazon.co.jp/dp/B08YPGTF2W?tag=lasikkentouka-22|
+chiran-tea|ちらん茶畑午後3時|||https://www.amazon.co.jp/dp/B008OCMUI6?tag=lasikkentouka-22|
+iska-cooler|イスカ コンパクトクーラーバッグ L|||https://www.amazon.co.jp/dp/B0925TX16C?tag=lasikkentouka-22|
+ti-tongs|Boundless Voyage チタントング|||https://www.amazon.co.jp/dp/B087QFXJJ8?tag=lasikkentouka-22|
+epi-sierra-cup|EPI フォールディングチタン シェラカップ|||https://www.amazon.co.jp/dp/B008BBVOIC?tag=lasikkentouka-22|
+helinox-ground-chair|ヘリノックス グラウンドチェア|||https://www.amazon.co.jp/dp/B079LRSRRV?tag=lasikkentouka-22|
+whatnot-chair|WHATNOT 折りたたみチェア|||https://www.amazon.co.jp/dp/B07Q4CRG1F?tag=lasikkentouka-22|
+geertop-mat|GEERTOP シリコナイジングマット|||https://www.amazon.co.jp/dp/B01E0TDH10?tag=lasikkentouka-22|
+ogawa-fire-blanket|ogawa ファイアプルーフブランケット|||https://www.amazon.co.jp/dp/B09QZ29ZYH?tag=lasikkentouka-22|
+opinel-8|オピネル #8|||https://www.amazon.co.jp/dp/B00EV7LJ2Q?tag=lasikkentouka-22|
+mora-companion|モーラ・ナイフ Companion MG|||https://www.amazon.co.jp/dp/B004ZAIXSC?tag=lasikkentouka-22|
+sean-tissue-case|ひつじのショーンのティッシュケース|||https://www.amazon.co.jp/dp/B072BY22D7?tag=lasikkentouka-22|
 """
 
 # お気に入りのもの。ここに載せた分だけ picks.html に出る。
