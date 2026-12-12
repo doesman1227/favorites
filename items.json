@@ -35,7 +35,7 @@
       "slug": "donabe",
       "title": "ご飯を炊く土鍋",
       "memo": "炊飯器ではなく土鍋で炊く。",
-      "use": "食器",
+      "use": "台所用品",
       "sub": "炊く"
     },
     {
@@ -252,6 +252,279 @@
       "title": "ルチルの水晶玉",
       "use": "可愛いもの",
       "sub": "お守りと置物"
+    },
+    {
+      "slug": "blueair-3250i",
+      "title": "ブルーエア 空気清浄機 Blue Max 3250i",
+      "url": "https://www.amazon.co.jp/dp/B08KPHZWHL",
+      "use": "家電",
+      "sub": "空気"
+    },
+    {
+      "slug": "tapo-l530e",
+      "title": "TP-Link Tapo スマート電球 L530E",
+      "url": "https://www.amazon.co.jp/dp/B092ZJKSGR",
+      "use": "家電",
+      "sub": "あかり"
+    },
+    {
+      "slug": "oral-b-io9",
+      "title": "オーラルB 電動歯ブラシ iO9",
+      "url": "https://www.amazon.co.jp/dp/B0BDFVQQDK",
+      "use": "からだのケア",
+      "sub": "歯"
+    },
+    {
+      "slug": "staub-gohan",
+      "title": "ストウブ ラ ココット de GOHAN S",
+      "url": "https://www.amazon.co.jp/dp/B001J6N1VY",
+      "use": "台所用品",
+      "sub": "炊く"
+    },
+    {
+      "slug": "sutto-pan",
+      "title": "四角いフライパン sutto",
+      "url": "https://www.amazon.co.jp/dp/B08F9RCD9G",
+      "use": "台所用品",
+      "sub": "焼く"
+    },
+    {
+      "slug": "kai-measuring-cup",
+      "title": "貝印 計量カップ 600ml",
+      "url": "https://www.amazon.co.jp/dp/B08KVS6D3G",
+      "use": "台所用品",
+      "sub": "量る・しまう"
+    },
+    {
+      "slug": "rice-container",
+      "title": "冷蔵庫に入る密閉米びつ",
+      "url": "https://www.amazon.co.jp/dp/B0D8B713FH",
+      "use": "台所用品",
+      "sub": "量る・しまう"
+    },
+    {
+      "slug": "uciy-hanging-storage",
+      "title": "Uciy 吊り下げ収納",
+      "url": "https://www.amazon.co.jp/dp/B0888Q4KQ2",
+      "use": "家具",
+      "sub": "収納"
+    },
+    {
+      "slug": "adidas-advancourt",
+      "title": "アディダス アドバンコート",
+      "url": "https://www.amazon.co.jp/dp/B0919P1DTM",
+      "use": "服",
+      "sub": "靴"
+    },
+    {
+      "slug": "tnf-etip-glove",
+      "title": "ノースフェイス イーチップグローブ",
+      "url": "https://www.amazon.co.jp/dp/B0C7CNT5GW",
+      "use": "服",
+      "sub": "手袋"
+    },
+    {
+      "slug": "gregory-sacoche",
+      "title": "グレゴリー クラシックサコッシュM",
+      "url": "https://www.amazon.co.jp/dp/B07FD13SYW",
+      "use": "服",
+      "sub": "かばん"
+    },
+    {
+      "slug": "nanga-eco-bag",
+      "title": "ナンガ ポケッタブルエコバッグ",
+      "url": "https://www.amazon.co.jp/dp/B09G9WJVFV",
+      "use": "服",
+      "sub": "かばん"
+    },
+    {
+      "slug": "clipa-2",
+      "title": "Clipa 2 バッグハンガー",
+      "url": "https://www.amazon.co.jp/dp/B01H19WHPI",
+      "use": "服",
+      "sub": "かばん"
+    },
+    {
+      "slug": "kizawa-umbrella",
+      "title": "KIZAWA カーボン折りたたみ傘",
+      "url": "https://www.amazon.co.jp/dp/B099DWHZNG",
+      "use": "服",
+      "sub": "傘"
+    },
+    {
+      "slug": "ogawa-parasol",
+      "title": "小川 innovator 日傘",
+      "url": "https://www.amazon.co.jp/dp/B0842YPC4C",
+      "use": "服",
+      "sub": "傘"
+    },
+    {
+      "slug": "attack-zero",
+      "title": "アタックZERO ドラム式専用",
+      "url": "https://www.amazon.co.jp/dp/B0GM6R2W5Q",
+      "use": "日用品",
+      "sub": "洗剤と柔軟剤"
+    },
+    {
+      "slug": "iroka-softener",
+      "title": "IROKA 柔軟剤 ネイキッドリリー",
+      "url": "https://www.amazon.co.jp/dp/B0915NGD2J",
+      "use": "日用品",
+      "sub": "洗剤と柔軟剤"
+    },
+    {
+      "slug": "wetty-oshibori",
+      "title": "和光堂 ウエッティー ポケット",
+      "url": "https://www.amazon.co.jp/dp/B000FQUI6K",
+      "use": "日用品",
+      "sub": "持ち歩く"
+    },
+    {
+      "slug": "bulldog-razor",
+      "title": "ブルドッグ 5枚刃 バンブーホルダー",
+      "url": "https://www.amazon.co.jp/dp/B07VL5TF8Z",
+      "use": "からだのケア",
+      "sub": "ひげと身だしなみ"
+    },
+    {
+      "slug": "panasonic-nose-trimmer",
+      "title": "パナソニック エチケットカッター ER-GN70",
+      "url": "https://www.amazon.co.jp/dp/B07FFGYWJ6",
+      "use": "からだのケア",
+      "sub": "ひげと身だしなみ"
+    },
+    {
+      "slug": "vaseline",
+      "title": "ヴァセリン オリジナル ピュアスキンジェリー",
+      "url": "https://www.amazon.co.jp/dp/B003ZX6SR8",
+      "use": "からだのケア",
+      "sub": "肌"
+    },
+    {
+      "slug": "hatomugi-lotion",
+      "title": "麗白 ハトムギ化粧水",
+      "url": "https://www.amazon.co.jp/dp/B01KNF2ZPE",
+      "use": "からだのケア",
+      "sub": "肌"
+    },
+    {
+      "slug": "kassa",
+      "title": "台湾檜のかっさ板",
+      "url": "https://www.amazon.co.jp/dp/B01G3IBON4",
+      "use": "からだのケア",
+      "sub": "ほぐす・温める"
+    },
+    {
+      "slug": "sennen-kyu",
+      "title": "せんねん灸 太陽",
+      "url": "https://www.amazon.co.jp/dp/B019QNC428",
+      "use": "からだのケア",
+      "sub": "ほぐす・温める"
+    },
+    {
+      "slug": "hyakudoku-kudashi",
+      "title": "百毒下し",
+      "url": "https://www.amazon.co.jp/dp/B00F4MRLLU",
+      "use": "からだのケア",
+      "sub": "くすり"
+    },
+    {
+      "slug": "wajima-salt",
+      "title": "能登 わじまの海塩",
+      "url": "https://www.amazon.co.jp/dp/B007ONC9R8",
+      "use": "食べもの",
+      "sub": "調味料"
+    },
+    {
+      "slug": "breitsamer-honey",
+      "title": "ブライトザマー アカシアハニー",
+      "url": "https://www.amazon.co.jp/dp/B00BBVWLH2",
+      "use": "食べもの",
+      "sub": "調味料"
+    },
+    {
+      "slug": "fukuren-soymilk",
+      "title": "ふくれん 無調整豆乳",
+      "url": "https://www.amazon.co.jp/dp/B08YPGTF2W",
+      "use": "食べもの",
+      "sub": "飲みもの"
+    },
+    {
+      "slug": "chiran-tea",
+      "title": "ちらん茶畑午後3時",
+      "url": "https://www.amazon.co.jp/dp/B008OCMUI6",
+      "use": "食べもの",
+      "sub": "飲みもの"
+    },
+    {
+      "slug": "iska-cooler",
+      "title": "イスカ コンパクトクーラーバッグ L",
+      "url": "https://www.amazon.co.jp/dp/B0925TX16C",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "ti-tongs",
+      "title": "Boundless Voyage チタントング",
+      "url": "https://www.amazon.co.jp/dp/B087QFXJJ8",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "epi-sierra-cup",
+      "title": "EPI フォールディングチタン シェラカップ",
+      "url": "https://www.amazon.co.jp/dp/B008BBVOIC",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "helinox-ground-chair",
+      "title": "ヘリノックス グラウンドチェア",
+      "url": "https://www.amazon.co.jp/dp/B079LRSRRV",
+      "use": "趣味用品",
+      "sub": "座る・敷く"
+    },
+    {
+      "slug": "whatnot-chair",
+      "title": "WHATNOT 折りたたみチェア",
+      "url": "https://www.amazon.co.jp/dp/B07Q4CRG1F",
+      "use": "趣味用品",
+      "sub": "座る・敷く"
+    },
+    {
+      "slug": "geertop-mat",
+      "title": "GEERTOP シリコナイジングマット",
+      "url": "https://www.amazon.co.jp/dp/B01E0TDH10",
+      "use": "趣味用品",
+      "sub": "座る・敷く"
+    },
+    {
+      "slug": "ogawa-fire-blanket",
+      "title": "ogawa ファイアプルーフブランケット",
+      "url": "https://www.amazon.co.jp/dp/B09QZ29ZYH",
+      "use": "趣味用品",
+      "sub": "座る・敷く"
+    },
+    {
+      "slug": "opinel-8",
+      "title": "オピネル #8",
+      "url": "https://www.amazon.co.jp/dp/B00EV7LJ2Q",
+      "use": "趣味用品",
+      "sub": "ナイフ"
+    },
+    {
+      "slug": "mora-companion",
+      "title": "モーラ・ナイフ Companion MG",
+      "url": "https://www.amazon.co.jp/dp/B004ZAIXSC",
+      "use": "趣味用品",
+      "sub": "ナイフ"
+    },
+    {
+      "slug": "sean-tissue-case",
+      "title": "ひつじのショーンのティッシュケース",
+      "url": "https://www.amazon.co.jp/dp/B072BY22D7",
+      "use": "可愛いもの",
+      "sub": "お守りと置物"
     }
   ],
   "wants": [
@@ -279,9 +552,11 @@
       "ref": "",
       "subs": [
         "洗濯",
-        "調理"
+        "調理",
+        "空気",
+        "あかり"
       ],
-      "n": 3
+      "n": 5
     },
     {
       "name": "家具",
@@ -289,19 +564,22 @@
       "icon": "bed",
       "ref": "",
       "subs": [
-        "寝具"
+        "寝具",
+        "収納"
       ],
-      "n": 1
+      "n": 2
     },
     {
-      "name": "食器",
-      "en": "TABLEWARE",
+      "name": "台所用品",
+      "en": "KITCHEN",
       "icon": "bowl",
       "ref": "",
       "subs": [
-        "炊く"
+        "炊く",
+        "焼く",
+        "量る・しまう"
       ],
-      "n": 1
+      "n": 5
     },
     {
       "name": "服",
@@ -312,7 +590,46 @@
         "部屋着",
         "ふだん着",
         "きちんとした服",
-        "靴"
+        "靴",
+        "手袋",
+        "かばん",
+        "傘"
+      ],
+      "n": 11
+    },
+    {
+      "name": "日用品",
+      "en": "HOUSEHOLD",
+      "icon": "washer",
+      "ref": "",
+      "subs": [
+        "洗剤と柔軟剤",
+        "持ち歩く"
+      ],
+      "n": 3
+    },
+    {
+      "name": "からだのケア",
+      "en": "BODY CARE",
+      "icon": "bath",
+      "ref": "",
+      "subs": [
+        "歯",
+        "ひげと身だしなみ",
+        "肌",
+        "ほぐす・温める",
+        "くすり"
+      ],
+      "n": 8
+    },
+    {
+      "name": "食べもの",
+      "en": "FOOD",
+      "icon": "cup",
+      "ref": "",
+      "subs": [
+        "調味料",
+        "飲みもの"
       ],
       "n": 4
     },
@@ -359,9 +676,12 @@
       "ref": "",
       "subs": [
         "キャンプ道具",
+        "キャンプの台所",
+        "座る・敷く",
+        "ナイフ",
         "カメラ"
       ],
-      "n": 6
+      "n": 15
     },
     {
       "name": "可愛いもの",
@@ -372,7 +692,7 @@
         "ハシビロコウ",
         "お守りと置物"
       ],
-      "n": 5
+      "n": 6
     }
   ],
   "left": ""

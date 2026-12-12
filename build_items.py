@@ -66,6 +66,45 @@ shoebill-cup|ハシビロコウのコップ||||
 koami-frog|小網神社のカエルのお守り|||https://www.koamijinja.or.jp/|
 danboard|ダンボーのフィギュア||||
 rutile-quartz|ルチルの水晶玉||||
+blueair-3250i|ブルーエア 空気清浄機 Blue Max 3250i|||https://www.amazon.co.jp/dp/B08KPHZWHL|
+tapo-l530e|TP-Link Tapo スマート電球 L530E|||https://www.amazon.co.jp/dp/B092ZJKSGR|
+oral-b-io9|オーラルB 電動歯ブラシ iO9|||https://www.amazon.co.jp/dp/B0BDFVQQDK|
+staub-gohan|ストウブ ラ ココット de GOHAN S|||https://www.amazon.co.jp/dp/B001J6N1VY|
+sutto-pan|四角いフライパン sutto|||https://www.amazon.co.jp/dp/B08F9RCD9G|
+kai-measuring-cup|貝印 計量カップ 600ml|||https://www.amazon.co.jp/dp/B08KVS6D3G|
+rice-container|冷蔵庫に入る密閉米びつ|||https://www.amazon.co.jp/dp/B0D8B713FH|
+uciy-hanging-storage|Uciy 吊り下げ収納|||https://www.amazon.co.jp/dp/B0888Q4KQ2|
+adidas-advancourt|アディダス アドバンコート|||https://www.amazon.co.jp/dp/B0919P1DTM|
+tnf-etip-glove|ノースフェイス イーチップグローブ|||https://www.amazon.co.jp/dp/B0C7CNT5GW|
+gregory-sacoche|グレゴリー クラシックサコッシュM|||https://www.amazon.co.jp/dp/B07FD13SYW|
+nanga-eco-bag|ナンガ ポケッタブルエコバッグ|||https://www.amazon.co.jp/dp/B09G9WJVFV|
+clipa-2|Clipa 2 バッグハンガー|||https://www.amazon.co.jp/dp/B01H19WHPI|
+kizawa-umbrella|KIZAWA カーボン折りたたみ傘|||https://www.amazon.co.jp/dp/B099DWHZNG|
+ogawa-parasol|小川 innovator 日傘|||https://www.amazon.co.jp/dp/B0842YPC4C|
+attack-zero|アタックZERO ドラム式専用|||https://www.amazon.co.jp/dp/B0GM6R2W5Q|
+iroka-softener|IROKA 柔軟剤 ネイキッドリリー|||https://www.amazon.co.jp/dp/B0915NGD2J|
+wetty-oshibori|和光堂 ウエッティー ポケット|||https://www.amazon.co.jp/dp/B000FQUI6K|
+bulldog-razor|ブルドッグ 5枚刃 バンブーホルダー|||https://www.amazon.co.jp/dp/B07VL5TF8Z|
+panasonic-nose-trimmer|パナソニック エチケットカッター ER-GN70|||https://www.amazon.co.jp/dp/B07FFGYWJ6|
+vaseline|ヴァセリン オリジナル ピュアスキンジェリー|||https://www.amazon.co.jp/dp/B003ZX6SR8|
+hatomugi-lotion|麗白 ハトムギ化粧水|||https://www.amazon.co.jp/dp/B01KNF2ZPE|
+kassa|台湾檜のかっさ板|||https://www.amazon.co.jp/dp/B01G3IBON4|
+sennen-kyu|せんねん灸 太陽|||https://www.amazon.co.jp/dp/B019QNC428|
+hyakudoku-kudashi|百毒下し|||https://www.amazon.co.jp/dp/B00F4MRLLU|
+wajima-salt|能登 わじまの海塩|||https://www.amazon.co.jp/dp/B007ONC9R8|
+breitsamer-honey|ブライトザマー アカシアハニー|||https://www.amazon.co.jp/dp/B00BBVWLH2|
+fukuren-soymilk|ふくれん 無調整豆乳|||https://www.amazon.co.jp/dp/B08YPGTF2W|
+chiran-tea|ちらん茶畑午後3時|||https://www.amazon.co.jp/dp/B008OCMUI6|
+iska-cooler|イスカ コンパクトクーラーバッグ L|||https://www.amazon.co.jp/dp/B0925TX16C|
+ti-tongs|Boundless Voyage チタントング|||https://www.amazon.co.jp/dp/B087QFXJJ8|
+epi-sierra-cup|EPI フォールディングチタン シェラカップ|||https://www.amazon.co.jp/dp/B008BBVOIC|
+helinox-ground-chair|ヘリノックス グラウンドチェア|||https://www.amazon.co.jp/dp/B079LRSRRV|
+whatnot-chair|WHATNOT 折りたたみチェア|||https://www.amazon.co.jp/dp/B07Q4CRG1F|
+geertop-mat|GEERTOP シリコナイジングマット|||https://www.amazon.co.jp/dp/B01E0TDH10|
+ogawa-fire-blanket|ogawa ファイアプルーフブランケット|||https://www.amazon.co.jp/dp/B09QZ29ZYH|
+opinel-8|オピネル #8|||https://www.amazon.co.jp/dp/B00EV7LJ2Q|
+mora-companion|モーラ・ナイフ Companion MG|||https://www.amazon.co.jp/dp/B004ZAIXSC|
+sean-tissue-case|ひつじのショーンのティッシュケース|||https://www.amazon.co.jp/dp/B072BY22D7|
 """
 
 # お気に入りのもの。ここに載せた分だけ picks.html に出る。
@@ -113,15 +152,35 @@ USES = """
 家電|APPLIANCES|washer|
   洗濯|washer
   調理|blender,hotcook
+  空気|blueair-3250i
+  あかり|tapo-l530e
 家具|FURNITURE|bed|
   寝具|simmons-mattress
-食器|TABLEWARE|bowl|
-  炊く|donabe
+  収納|uciy-hanging-storage
+台所用品|KITCHEN|bowl|
+  炊く|donabe,staub-gohan
+  焼く|sutto-pan
+  量る・しまう|kai-measuring-cup,rice-container
 服|APPAREL|shirt|
   部屋着|gelato-pique-pajamas
   ふだん着|united-tokyo
   きちんとした服|suit-shirt
-  靴|running-shoes
+  靴|running-shoes,adidas-advancourt
+  手袋|tnf-etip-glove
+  かばん|gregory-sacoche,nanga-eco-bag,clipa-2
+  傘|kizawa-umbrella,ogawa-parasol
+日用品|HOUSEHOLD|washer|
+  洗剤と柔軟剤|attack-zero,iroka-softener
+  持ち歩く|wetty-oshibori
+からだのケア|BODY CARE|bath|
+  歯|oral-b-io9
+  ひげと身だしなみ|bulldog-razor,panasonic-nose-trimmer
+  肌|vaseline,hatomugi-lotion
+  ほぐす・温める|kassa,sennen-kyu
+  くすり|hyakudoku-kudashi
+食べもの|FOOD|cup|
+  調味料|wajima-salt,breitsamer-honey
+  飲みもの|fukuren-soymilk,chiran-tea
 文房具|STATIONERY|pen|
   ペン|waterman
 デジタルツール|DIGITAL|laptop|
@@ -136,10 +195,13 @@ USES = """
   おかね|money-forward
 趣味用品|HOBBY|tent|
   キャンプ道具|trangia-mestin,nemo-atom-2p,stellaridge-1,downhugger-800,field-hopper
+  キャンプの台所|iska-cooler,ti-tongs,epi-sierra-cup
+  座る・敷く|helinox-ground-chair,whatnot-chair,geertop-mat,ogawa-fire-blanket
+  ナイフ|opinel-8,mora-companion
   カメラ|ricoh-gr3
 可愛いもの|CUTE|bird|
   ハシビロコウ|shoebill-figure,shoebill-cup
-  お守りと置物|koami-frog,danboard,rutile-quartz
+  お守りと置物|koami-frog,danboard,rutile-quartz,sean-tissue-case
 """
 
 # 領域に入れないもの。いまは無い。
