@@ -33,13 +33,10 @@ NOTE = ("モノ（持ってるもの・お気に入りのもの・欲しいも�
 # 一行は「それが何か」の説明。気に入っている理由は PICKS の側に書く。
 ROWS = """
 washer|パナソニック Cuble NA-VG730（ドラム式洗濯機）||||
-blender|ブレンダー||||
+blender|ブラウン マルチクイック1 MQ100（ブレンダー）||||
 hotcook|SHARP KN-HW10E-B|||https://jp.sharp/hotcook/products/knhw10e/|
 simmons-mattress|シモンズのマットレス（シングル）|||https://www.simmons.co.jp/|
-donabe|ご飯を炊く土鍋||||
 gelato-pique-pajamas|ジェラートピケのパジャマ|||https://gelatopique.com/|
-united-tokyo|UNITED TOKYO の服|||https://united-tokyo.com/|
-suit-shirt|動きやすいスーツとシャツ||||
 running-shoes|ナイキ ストラクチャー 26||||
 ships-ma1|SHIPS MA-1 リブ ブルゾン|||https://www.shipsltd.co.jp/g/g114000395/|
 glr-carreman-cardigan|glr CARREMAN イージーカーディガン|||https://store.united-arrows.co.jp/brand/glr/item/3200026S0644|
@@ -171,10 +168,7 @@ PICKS = {
     "blender": "準備と片付けが軽いので、使う回数が落ちない。",
     "hotcook": "自動調理鍋。材料を入れて放っておける。ここも手間を引き受けてくれる側。",
     "simmons-mattress": "いちばん気に入っている家具。シングルなので、もう少し大きいものに替えたい。",
-    "donabe": "炊飯器ではなく土鍋で炊く。",
     "gelato-pique-pajamas": "着ると調子がいい。肌ざわりで選んでいる。",
-    "united-tokyo": "肌触りのよさで選んだもの。",
-    "suit-shirt": "きちんと見えることと、体が楽であることの両立。",
     "running-shoes": "よく歩くので、靴は履き心地から選ぶ。",
     "waterman": "いま使っているペン。",
     "logicool-mouse": "手に合っている。毎日触るものほど差が出る。",
@@ -216,7 +210,7 @@ USES = """
   収納|uciy-hanging-storage,heian-tension-rod,trusco-danboard
   机まわり|bauhutte-arancia,ergotron-lx,lesmo-station,bluelounge-cablebox,ottostyle-table
 台所用品|KITCHEN|bowl|
-  炊く|donabe,staub-gohan
+  炊く|staub-gohan
   焼く|sutto-pan
   道具|tfal-tools
   お茶とコーヒー|hario-kyusu,wahei-campana-kettle
@@ -226,8 +220,6 @@ USES = """
   アウター|takeo-stand-collar-coat,takeo-p-coat,ships-ma1,glr-carreman-cardigan,glr-tailored-jacket,reservoir-zip-parka,ut-outlast-cardigan
   トップス|ut-sea-island-tee,glr-oxford-shirt,ships-cashmere-knit,ships-milano-rib-tee,ut-outlast-shirt
   ボトムス|ships-easy-pants,glr-olmai-pants,glr-smart-leg-pants
-  ふだん着|united-tokyo
-  きちんとした服|suit-shirt
   靴|camper-pix,adidas-grand-court,adidas-advancourt,running-shoes
   手袋と財布|tnf-etip-glove,abrasus-wallet
   かばん|porter-lift-shoulder,gregory-sacoche,nanga-eco-bag,clipa-2
