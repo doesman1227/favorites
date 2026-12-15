@@ -383,6 +383,12 @@
       "sub": "歯"
     },
     {
+      "slug": "doltz-jet-washer",
+      "title": "パナソニック ジェットウォッシャー ドルツ EW-DJ52",
+      "use": "からだのケア",
+      "sub": "歯"
+    },
+    {
       "slug": "staub-gohan",
       "title": "ストウブ ラ ココット de GOHAN S",
       "url": "https://www.amazon.co.jp/dp/B001J6N1VY?tag=lasikkentouka-22",
@@ -1011,7 +1017,7 @@
         "ほぐす・温める",
         "くすり"
       ],
-      "n": 11
+      "n": 12
     },
     {
       "name": "食べもの",

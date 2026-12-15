@@ -85,6 +85,7 @@ rutile-quartz|ルチルの水晶玉||||
 blueair-3250i|ブルーエア 空気清浄機 Blue Max 3250i|||https://www.amazon.co.jp/dp/B08KPHZWHL?tag=lasikkentouka-22|
 tapo-l530e|TP-Link Tapo スマート電球 L530E|||https://www.amazon.co.jp/dp/B092ZJKSGR?tag=lasikkentouka-22|
 oral-b-io9|オーラルB 電動歯ブラシ iO9|||https://www.amazon.co.jp/dp/B0BDFVQQDK?tag=lasikkentouka-22|
+doltz-jet-washer|パナソニック ジェットウォッシャー ドルツ EW-DJ52||||
 staub-gohan|ストウブ ラ ココット de GOHAN S|||https://www.amazon.co.jp/dp/B001J6N1VY?tag=lasikkentouka-22|
 sutto-pan|四角いフライパン sutto|||https://www.amazon.co.jp/dp/B08F9RCD9G?tag=lasikkentouka-22|
 kai-measuring-cup|貝印 計量カップ 600ml|||https://www.amazon.co.jp/dp/B08KVS6D3G?tag=lasikkentouka-22|
@@ -237,7 +238,7 @@ USES = """
   道具|promart-measure
   持ち歩く|wetty-oshibori,compression-pouch
 からだのケア|BODY CARE|bath|
-  歯|oral-b-io9
+  歯|oral-b-io9,doltz-jet-washer
   髪|panasonic-nanocare
   ひげと身だしなみ|bulldog-razor,panasonic-nose-trimmer,national-ear-trimmer,kiya-nail-clipper
   肌|vaseline,hatomugi-lotion
