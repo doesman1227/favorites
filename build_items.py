@@ -40,7 +40,23 @@ donabe|ご飯を炊く土鍋||||
 gelato-pique-pajamas|ジェラートピケのパジャマ|||https://gelatopique.com/|
 united-tokyo|UNITED TOKYO の服|||https://united-tokyo.com/|
 suit-shirt|動きやすいスーツとシャツ||||
-running-shoes|歩きやすいランニングシューズ||||
+running-shoes|ナイキ ストラクチャー 26||||
+ships-ma1|SHIPS MA-1 リブ ブルゾン|||https://www.shipsltd.co.jp/g/g114000395/|
+glr-carreman-cardigan|glr CARREMAN イージーカーディガン|||https://store.united-arrows.co.jp/brand/glr/item/3200026S0644|
+glr-tailored-jacket|glr テーラードジャケット|||https://store.united-arrows.co.jp/brand/glr/item/3200026S0442|
+reservoir-zip-parka|RESERVOIR 24Gウール ジップパーカー||||
+ut-outlast-cardigan|UNITED TOKYO アウトラスト カーディガン||||
+ut-sea-island-tee|UNITED TOKYO SEA ISLAND COTTON LS T||||
+glr-oxford-shirt|glr W/R オックスシャツ|||https://store.united-arrows.co.jp/brand/glr/item/3200026S0510|
+ships-cashmere-knit|SHIPS コットンカシミヤニット|||https://www.shipsltd.co.jp/g/g116060054/|
+ships-milano-rib-tee|SHIPS ミラノリブ Tシャツ|||https://www.shipsltd.co.jp/g/g112115722/|
+ut-outlast-shirt|UNITED TOKYO アウトラスト LSシャツ||||
+ships-easy-pants|SHIPS イージーパンツ|||https://www.shipsltd.co.jp/g/g113114279/|
+glr-olmai-pants|glr オルマイパンツ|||https://store.united-arrows.co.jp/brand/glr/item/3200025Y0095|
+glr-smart-leg-pants|glr TC サテン スマートレッグ S1 パンツ|||https://store.united-arrows.co.jp/brand/glr/item/3200026S0602|
+camper-pix|CAMPER PIX|||https://www.camper.com/ja_JP/men/shoes/pix/camper-pix-K101076-001|
+adidas-grand-court|アディダス グランドコート|||https://www.amazon.co.jp/dp/B09VSZ297D?tag=lasikkentouka-22|
+porter-lift-shoulder|PORTER LIFT ショルダーバッグ|||https://www.bag-selection.co.jp/c/brand/_p/PORTER/PORTER_L/LIFT/822-06129|
 waterman|ウォーターマンのボールペン|||https://www.waterman.com/|
 iphone|iPhone|||https://www.apple.com/jp/iphone/|
 mac|Mac|||https://www.apple.com/jp/mac/|
@@ -163,11 +179,14 @@ USES = """
   量る・しまう|kai-measuring-cup,rice-container
 服|APPAREL|shirt|
   部屋着|gelato-pique-pajamas
+  アウター|ships-ma1,glr-carreman-cardigan,glr-tailored-jacket,reservoir-zip-parka,ut-outlast-cardigan
+  トップス|ut-sea-island-tee,glr-oxford-shirt,ships-cashmere-knit,ships-milano-rib-tee,ut-outlast-shirt
+  ボトムス|ships-easy-pants,glr-olmai-pants,glr-smart-leg-pants
   ふだん着|united-tokyo
   きちんとした服|suit-shirt
-  靴|running-shoes,adidas-advancourt
+  靴|camper-pix,adidas-grand-court,adidas-advancourt,running-shoes
   手袋|tnf-etip-glove
-  かばん|gregory-sacoche,nanga-eco-bag,clipa-2
+  かばん|porter-lift-shoulder,gregory-sacoche,nanga-eco-bag,clipa-2
   傘|kizawa-umbrella,ogawa-parasol
 日用品|HOUSEHOLD|washer|
   洗剤と柔軟剤|attack-zero,iroka-softener

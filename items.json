@@ -63,10 +63,118 @@
     },
     {
       "slug": "running-shoes",
-      "title": "歩きやすいランニングシューズ",
+      "title": "ナイキ ストラクチャー 26",
       "memo": "よく歩くので、靴は履き心地から選ぶ。",
       "use": "服",
       "sub": "靴"
+    },
+    {
+      "slug": "ships-ma1",
+      "title": "SHIPS MA-1 リブ ブルゾン",
+      "url": "https://www.shipsltd.co.jp/g/g114000395/",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "glr-carreman-cardigan",
+      "title": "glr CARREMAN イージーカーディガン",
+      "url": "https://store.united-arrows.co.jp/brand/glr/item/3200026S0644",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "glr-tailored-jacket",
+      "title": "glr テーラードジャケット",
+      "url": "https://store.united-arrows.co.jp/brand/glr/item/3200026S0442",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "reservoir-zip-parka",
+      "title": "RESERVOIR 24Gウール ジップパーカー",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "ut-outlast-cardigan",
+      "title": "UNITED TOKYO アウトラスト カーディガン",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "ut-sea-island-tee",
+      "title": "UNITED TOKYO SEA ISLAND COTTON LS T",
+      "use": "服",
+      "sub": "トップス"
+    },
+    {
+      "slug": "glr-oxford-shirt",
+      "title": "glr W/R オックスシャツ",
+      "url": "https://store.united-arrows.co.jp/brand/glr/item/3200026S0510",
+      "use": "服",
+      "sub": "トップス"
+    },
+    {
+      "slug": "ships-cashmere-knit",
+      "title": "SHIPS コットンカシミヤニット",
+      "url": "https://www.shipsltd.co.jp/g/g116060054/",
+      "use": "服",
+      "sub": "トップス"
+    },
+    {
+      "slug": "ships-milano-rib-tee",
+      "title": "SHIPS ミラノリブ Tシャツ",
+      "url": "https://www.shipsltd.co.jp/g/g112115722/",
+      "use": "服",
+      "sub": "トップス"
+    },
+    {
+      "slug": "ut-outlast-shirt",
+      "title": "UNITED TOKYO アウトラスト LSシャツ",
+      "use": "服",
+      "sub": "トップス"
+    },
+    {
+      "slug": "ships-easy-pants",
+      "title": "SHIPS イージーパンツ",
+      "url": "https://www.shipsltd.co.jp/g/g113114279/",
+      "use": "服",
+      "sub": "ボトムス"
+    },
+    {
+      "slug": "glr-olmai-pants",
+      "title": "glr オルマイパンツ",
+      "url": "https://store.united-arrows.co.jp/brand/glr/item/3200025Y0095",
+      "use": "服",
+      "sub": "ボトムス"
+    },
+    {
+      "slug": "glr-smart-leg-pants",
+      "title": "glr TC サテン スマートレッグ S1 パンツ",
+      "url": "https://store.united-arrows.co.jp/brand/glr/item/3200026S0602",
+      "use": "服",
+      "sub": "ボトムス"
+    },
+    {
+      "slug": "camper-pix",
+      "title": "CAMPER PIX",
+      "url": "https://www.camper.com/ja_JP/men/shoes/pix/camper-pix-K101076-001",
+      "use": "服",
+      "sub": "靴"
+    },
+    {
+      "slug": "adidas-grand-court",
+      "title": "アディダス グランドコート",
+      "url": "https://www.amazon.co.jp/dp/B09VSZ297D?tag=lasikkentouka-22",
+      "use": "服",
+      "sub": "靴"
+    },
+    {
+      "slug": "porter-lift-shoulder",
+      "title": "PORTER LIFT ショルダーバッグ",
+      "url": "https://www.bag-selection.co.jp/c/brand/_p/PORTER/PORTER_L/LIFT/822-06129",
+      "use": "服",
+      "sub": "かばん"
     },
     {
       "slug": "waterman",
@@ -588,6 +696,9 @@
       "ref": "",
       "subs": [
         "部屋着",
+        "アウター",
+        "トップス",
+        "ボトムス",
         "ふだん着",
         "きちんとした服",
         "靴",
@@ -595,7 +706,7 @@
         "かばん",
         "傘"
       ],
-      "n": 11
+      "n": 27
     },
     {
       "name": "日用品",
