@@ -3,7 +3,7 @@
   "items": [
     {
       "slug": "washer",
-      "title": "ドラム式洗濯機",
+      "title": "パナソニック Cuble NA-VG730（ドラム式洗濯機）",
       "memo": "洗って乾かすまでが一度で終わる。干す工程が消えた。",
       "use": "家電",
       "sub": "洗濯"
@@ -293,7 +293,7 @@
     },
     {
       "slug": "nemo-atom-2p",
-      "title": "ニーモ アトム 2P",
+      "title": "ニーモ アトム 2P（専用フットプリント付き）",
       "url": "https://nemoequipment.jp/collections/tent-and-shelters-tents",
       "memo": "テント。",
       "use": "趣味用品",
@@ -429,7 +429,7 @@
       "title": "ノースフェイス イーチップグローブ",
       "url": "https://www.amazon.co.jp/dp/B0C7CNT5GW?tag=lasikkentouka-22",
       "use": "服",
-      "sub": "手袋"
+      "sub": "手袋と財布"
     },
     {
       "slug": "gregory-sacoche",
@@ -471,14 +471,14 @@
       "title": "アタックZERO ドラム式専用",
       "url": "https://www.amazon.co.jp/dp/B0GM6R2W5Q?tag=lasikkentouka-22",
       "use": "日用品",
-      "sub": "洗剤と柔軟剤"
+      "sub": "洗濯"
     },
     {
       "slug": "iroka-softener",
       "title": "IROKA 柔軟剤 ネイキッドリリー",
       "url": "https://www.amazon.co.jp/dp/B0915NGD2J?tag=lasikkentouka-22",
       "use": "日用品",
-      "sub": "洗剤と柔軟剤"
+      "sub": "洗濯"
     },
     {
       "slug": "wetty-oshibori",
@@ -618,14 +618,14 @@
       "title": "オピネル #8",
       "url": "https://www.amazon.co.jp/dp/B00EV7LJ2Q?tag=lasikkentouka-22",
       "use": "趣味用品",
-      "sub": "ナイフ"
+      "sub": "刃物"
     },
     {
       "slug": "mora-companion",
       "title": "モーラ・ナイフ Companion MG",
       "url": "https://www.amazon.co.jp/dp/B004ZAIXSC?tag=lasikkentouka-22",
       "use": "趣味用品",
-      "sub": "ナイフ"
+      "sub": "刃物"
     },
     {
       "slug": "sean-tissue-case",
@@ -633,6 +633,280 @@
       "url": "https://www.amazon.co.jp/dp/B072BY22D7?tag=lasikkentouka-22",
       "use": "可愛いもの",
       "sub": "お守りと置物"
+    },
+    {
+      "slug": "lg-27ul500",
+      "title": "LG 27インチ 4Kディスプレイ 27UL500-W",
+      "use": "デジタルツール",
+      "sub": "モニタ"
+    },
+    {
+      "slug": "muji-bed-frame",
+      "title": "無印良品 ベッドフレーム（シングル）",
+      "use": "家具",
+      "sub": "寝具"
+    },
+    {
+      "slug": "tempur-neck-pillow",
+      "title": "テンピュール オリジナルネックピロー",
+      "use": "家具",
+      "sub": "寝具"
+    },
+    {
+      "slug": "tansu-mattress",
+      "title": "タンスのゲン 三つ折り高反発マットレス",
+      "url": "https://www.amazon.co.jp/dp/B0F3CDDM1S?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "寝具"
+    },
+    {
+      "slug": "ergotron-lx",
+      "title": "エルゴトロン LX デスクマウント モニターアーム",
+      "url": "https://www.amazon.co.jp/dp/B00358RIRC?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "机まわり"
+    },
+    {
+      "slug": "bauhutte-arancia",
+      "title": "バウヒュッテ アランシア オフィスチェア",
+      "url": "https://www.amazon.co.jp/dp/B001ROWYL6?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "机まわり"
+    },
+    {
+      "slug": "lesmo-station",
+      "title": "I'mD レセブ モバイルステーション",
+      "url": "https://www.amazon.co.jp/dp/B001E7D54G?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "机まわり"
+    },
+    {
+      "slug": "bluelounge-cablebox",
+      "title": "Bluelounge ケーブルボックス",
+      "url": "https://www.amazon.co.jp/dp/B001DZGGM2?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "机まわり"
+    },
+    {
+      "slug": "ottostyle-table",
+      "title": "ottostyle 木製折りたたみテーブル",
+      "url": "https://www.amazon.co.jp/dp/B01JRNWIV4?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "机まわり"
+    },
+    {
+      "slug": "heian-tension-rod",
+      "title": "平安伸銅 強力突っ張り棒",
+      "url": "https://www.amazon.co.jp/dp/B00ANY775E?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "収納"
+    },
+    {
+      "slug": "trusco-danboard",
+      "title": "TRUSCO ダンボー 折りたたみコンテナ 50L",
+      "url": "https://www.amazon.co.jp/dp/B06WGM5851?tag=lasikkentouka-22",
+      "use": "家具",
+      "sub": "収納"
+    },
+    {
+      "slug": "hario-kyusu",
+      "title": "HARIO 茶茶急須 丸",
+      "url": "https://www.amazon.co.jp/dp/B0006HINDI?tag=lasikkentouka-22",
+      "use": "台所用品",
+      "sub": "お茶とコーヒー"
+    },
+    {
+      "slug": "wahei-campana-kettle",
+      "title": "和平フレイズ カンパーナ ケトル",
+      "url": "https://www.amazon.co.jp/dp/B001L4N5AG?tag=lasikkentouka-22",
+      "use": "台所用品",
+      "sub": "お茶とコーヒー"
+    },
+    {
+      "slug": "tfal-tools",
+      "title": "ティファール キッチンツール 4点セット",
+      "url": "https://www.amazon.co.jp/dp/B00ZVRVURY?tag=lasikkentouka-22",
+      "use": "台所用品",
+      "sub": "道具"
+    },
+    {
+      "slug": "kc-wrap-holder",
+      "title": "KC ラップ&ペーパーホルダーDX",
+      "url": "https://www.amazon.co.jp/dp/B007T8C9PK?tag=lasikkentouka-22",
+      "use": "台所用品",
+      "sub": "量る・しまう"
+    },
+    {
+      "slug": "pearl-rice-bin",
+      "title": "パール金属 米びつ 5kg",
+      "url": "https://www.amazon.co.jp/dp/B01COWXBOI?tag=lasikkentouka-22",
+      "use": "台所用品",
+      "sub": "量る・しまう"
+    },
+    {
+      "slug": "miuphro-laundry-net",
+      "title": "Miuphro 洗濯ネット 6枚セット",
+      "url": "https://www.amazon.co.jp/dp/B07PZC9JFK?tag=lasikkentouka-22",
+      "use": "日用品",
+      "sub": "洗濯"
+    },
+    {
+      "slug": "compression-pouch",
+      "title": "圧縮トラベルポーチ",
+      "url": "https://www.amazon.co.jp/dp/B07Z7Q2C1M?tag=lasikkentouka-22",
+      "use": "日用品",
+      "sub": "持ち歩く"
+    },
+    {
+      "slug": "3m-floor-mop",
+      "title": "3M フロアモップ",
+      "url": "https://www.amazon.co.jp/dp/B07XHKJQBR?tag=lasikkentouka-22",
+      "use": "日用品",
+      "sub": "掃除と風呂"
+    },
+    {
+      "slug": "risu-bath-chair",
+      "title": "リス 風呂椅子250",
+      "url": "https://www.amazon.co.jp/dp/B005GNT07K?tag=lasikkentouka-22",
+      "use": "日用品",
+      "sub": "掃除と風呂"
+    },
+    {
+      "slug": "promart-measure",
+      "title": "プロマート ルーバンミニメジャー 2m",
+      "url": "https://www.amazon.co.jp/dp/B001WHMGSO?tag=lasikkentouka-22",
+      "use": "日用品",
+      "sub": "道具"
+    },
+    {
+      "slug": "panasonic-nanocare",
+      "title": "パナソニック ナノケア EH-NA99",
+      "url": "https://www.amazon.co.jp/dp/B073WC9Y1B?tag=lasikkentouka-22",
+      "use": "からだのケア",
+      "sub": "髪"
+    },
+    {
+      "slug": "national-ear-trimmer",
+      "title": "ナショナル 耳毛カッター ER402P",
+      "url": "https://www.amazon.co.jp/dp/B0000C9H8C?tag=lasikkentouka-22",
+      "use": "からだのケア",
+      "sub": "ひげと身だしなみ"
+    },
+    {
+      "slug": "kiya-nail-clipper",
+      "title": "木屋 爪切り",
+      "url": "https://www.amazon.co.jp/dp/B001K7HVTK?tag=lasikkentouka-22",
+      "use": "からだのケア",
+      "sub": "ひげと身だしなみ"
+    },
+    {
+      "slug": "cio-charger",
+      "title": "CIO Mate Charger003 20W",
+      "url": "https://www.amazon.co.jp/dp/B0CZKX7W9L?tag=lasikkentouka-22",
+      "use": "デジタルツール",
+      "sub": "充電"
+    },
+    {
+      "slug": "voltme-battery",
+      "title": "VOLTME 薄型モバイルバッテリー 10000mAh",
+      "url": "https://www.amazon.co.jp/dp/B0DLNYQJ12?tag=lasikkentouka-22",
+      "use": "デジタルツール",
+      "sub": "充電"
+    },
+    {
+      "slug": "abrasus-wallet",
+      "title": "アブラサス 薄い財布（ボルドー）",
+      "use": "服",
+      "sub": "手袋と財布"
+    },
+    {
+      "slug": "takeo-stand-collar-coat",
+      "title": "TAKEO KIKUCHI スタンドカラーコート",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "takeo-p-coat",
+      "title": "TAKEO KIKUCHI Pコート（ネイビー）",
+      "use": "服",
+      "sub": "アウター"
+    },
+    {
+      "slug": "magna-cutlery",
+      "title": "MAGNA カトラリー 4点セット",
+      "url": "https://www.amazon.co.jp/dp/B01MR0HVF5?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "captain-stag-mill",
+      "title": "キャプテンスタッグ セラミックコーヒーミル",
+      "url": "https://www.amazon.co.jp/dp/B01KWSX8BW?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "logos-egg-holder",
+      "title": "ロゴス トレックエッグホルダー",
+      "url": "https://www.amazon.co.jp/dp/B0078S6XXA?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "soto-slide-torch",
+      "title": "ソト スライドガストーチ ST-480",
+      "url": "https://www.amazon.co.jp/dp/B004WMPFWA?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "火"
+    },
+    {
+      "slug": "solo-stove",
+      "title": "ソロストーブ",
+      "url": "https://www.amazon.co.jp/dp/B008OYOCV2?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "火"
+    },
+    {
+      "slug": "primus-easycook",
+      "title": "プリムス イージークックNS ソロセットM",
+      "url": "https://www.amazon.co.jp/dp/B00JL6MW00?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "キャンプの台所"
+    },
+    {
+      "slug": "helinox-chair-one",
+      "title": "ヘリノックス チェアワン",
+      "url": "https://www.amazon.co.jp/dp/B007LWI6MO?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "座る・敷く"
+    },
+    {
+      "slug": "silky-pocketboy",
+      "title": "シルキー ポケットボーイ カーブ",
+      "url": "https://www.amazon.co.jp/dp/B073XJLXMW?tag=lasikkentouka-22",
+      "use": "趣味用品",
+      "sub": "刃物"
+    },
+    {
+      "slug": "ueda-shoji-book",
+      "title": "植田正治作品集",
+      "url": "https://www.amazon.co.jp/dp/4309277284?tag=lasikkentouka-22",
+      "use": "本",
+      "sub": "写真と音楽"
+    },
+    {
+      "slug": "black-box-mrchildren",
+      "title": "BLACK BOX -unpainted face of Mr.Children-",
+      "url": "https://www.amazon.co.jp/dp/4865061312?tag=lasikkentouka-22",
+      "use": "本",
+      "sub": "写真と音楽"
+    },
+    {
+      "slug": "katsuma-framework",
+      "title": "勝間和代のビジネス頭を創る7つのフレームワーク力",
+      "url": "https://www.amazon.co.jp/dp/4887596391?tag=lasikkentouka-22",
+      "use": "本",
+      "sub": "考え方"
     }
   ],
   "wants": [
@@ -673,9 +947,10 @@
       "ref": "",
       "subs": [
         "寝具",
-        "収納"
+        "収納",
+        "机まわり"
       ],
-      "n": 2
+      "n": 12
     },
     {
       "name": "台所用品",
@@ -685,9 +960,11 @@
       "subs": [
         "炊く",
         "焼く",
+        "道具",
+        "お茶とコーヒー",
         "量る・しまう"
       ],
-      "n": 5
+      "n": 10
     },
     {
       "name": "服",
@@ -702,11 +979,11 @@
         "ふだん着",
         "きちんとした服",
         "靴",
-        "手袋",
+        "手袋と財布",
         "かばん",
         "傘"
       ],
-      "n": 27
+      "n": 30
     },
     {
       "name": "日用品",
@@ -714,10 +991,12 @@
       "icon": "washer",
       "ref": "",
       "subs": [
-        "洗剤と柔軟剤",
+        "洗濯",
+        "掃除と風呂",
+        "道具",
         "持ち歩く"
       ],
-      "n": 3
+      "n": 8
     },
     {
       "name": "からだのケア",
@@ -726,12 +1005,13 @@
       "ref": "",
       "subs": [
         "歯",
+        "髪",
         "ひげと身だしなみ",
         "肌",
         "ほぐす・温める",
         "くすり"
       ],
-      "n": 8
+      "n": 11
     },
     {
       "name": "食べもの",
@@ -761,11 +1041,13 @@
       "ref": "",
       "subs": [
         "パソコンとスマホ",
+        "モニタ",
+        "充電",
         "入力機器",
         "音",
         "身につけるもの"
       ],
-      "n": 5
+      "n": 8
     },
     {
       "name": "サービス",
@@ -788,11 +1070,23 @@
       "subs": [
         "キャンプ道具",
         "キャンプの台所",
+        "火",
         "座る・敷く",
-        "ナイフ",
+        "刃物",
         "カメラ"
       ],
-      "n": 15
+      "n": 23
+    },
+    {
+      "name": "本",
+      "en": "BOOKS",
+      "icon": "book",
+      "ref": "",
+      "subs": [
+        "写真と音楽",
+        "考え方"
+      ],
+      "n": 3
     },
     {
       "name": "可愛いもの",

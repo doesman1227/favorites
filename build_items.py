@@ -32,7 +32,7 @@ NOTE = ("モノ（持ってるもの・お気に入りのもの・欲しいも�
 # 年は使い始めた年。まだどれも分からないので空にしてある（一件も無いので年別の節は出ない）。
 # 一行は「それが何か」の説明。気に入っている理由は PICKS の側に書く。
 ROWS = """
-washer|ドラム式洗濯機||||
+washer|パナソニック Cuble NA-VG730（ドラム式洗濯機）||||
 blender|ブレンダー||||
 hotcook|SHARP KN-HW10E-B|||https://jp.sharp/hotcook/products/knhw10e/|
 simmons-mattress|シモンズのマットレス（シングル）|||https://www.simmons.co.jp/|
@@ -72,7 +72,7 @@ u-next|U-NEXT|||https://video.unext.jp/|
 prime-music|Amazon Prime Music|||https://www.amazon.co.jp/music/prime|
 money-forward|Money Forward|||https://moneyforward.com/|
 trangia-mestin|トランギア メスティン|||https://trangia.se/en/product-category/mess-tins/|
-nemo-atom-2p|ニーモ アトム 2P|||https://nemoequipment.jp/collections/tent-and-shelters-tents|
+nemo-atom-2p|ニーモ アトム 2P（専用フットプリント付き）|||https://nemoequipment.jp/collections/tent-and-shelters-tents|
 stellaridge-1|モンベル ステラリッジ テント1|||https://webshop.montbell.jp/goods/disp_fo.php?product_id=1122648|
 downhugger-800|モンベル アルパイン ダウンハガー 800 #1||||
 field-hopper|ソト フィールドホッパー|||https://soto.shinfuji.co.jp/products/st-630/|
@@ -121,6 +121,46 @@ ogawa-fire-blanket|ogawa ファイアプルーフブランケット|||https://ww
 opinel-8|オピネル #8|||https://www.amazon.co.jp/dp/B00EV7LJ2Q?tag=lasikkentouka-22|
 mora-companion|モーラ・ナイフ Companion MG|||https://www.amazon.co.jp/dp/B004ZAIXSC?tag=lasikkentouka-22|
 sean-tissue-case|ひつじのショーンのティッシュケース|||https://www.amazon.co.jp/dp/B072BY22D7?tag=lasikkentouka-22|
+lg-27ul500|LG 27インチ 4Kディスプレイ 27UL500-W||||
+muji-bed-frame|無印良品 ベッドフレーム（シングル）||||
+tempur-neck-pillow|テンピュール オリジナルネックピロー||||
+tansu-mattress|タンスのゲン 三つ折り高反発マットレス|||https://www.amazon.co.jp/dp/B0F3CDDM1S?tag=lasikkentouka-22|
+ergotron-lx|エルゴトロン LX デスクマウント モニターアーム|||https://www.amazon.co.jp/dp/B00358RIRC?tag=lasikkentouka-22|
+bauhutte-arancia|バウヒュッテ アランシア オフィスチェア|||https://www.amazon.co.jp/dp/B001ROWYL6?tag=lasikkentouka-22|
+lesmo-station|I'mD レセブ モバイルステーション|||https://www.amazon.co.jp/dp/B001E7D54G?tag=lasikkentouka-22|
+bluelounge-cablebox|Bluelounge ケーブルボックス|||https://www.amazon.co.jp/dp/B001DZGGM2?tag=lasikkentouka-22|
+ottostyle-table|ottostyle 木製折りたたみテーブル|||https://www.amazon.co.jp/dp/B01JRNWIV4?tag=lasikkentouka-22|
+heian-tension-rod|平安伸銅 強力突っ張り棒|||https://www.amazon.co.jp/dp/B00ANY775E?tag=lasikkentouka-22|
+trusco-danboard|TRUSCO ダンボー 折りたたみコンテナ 50L|||https://www.amazon.co.jp/dp/B06WGM5851?tag=lasikkentouka-22|
+hario-kyusu|HARIO 茶茶急須 丸|||https://www.amazon.co.jp/dp/B0006HINDI?tag=lasikkentouka-22|
+wahei-campana-kettle|和平フレイズ カンパーナ ケトル|||https://www.amazon.co.jp/dp/B001L4N5AG?tag=lasikkentouka-22|
+tfal-tools|ティファール キッチンツール 4点セット|||https://www.amazon.co.jp/dp/B00ZVRVURY?tag=lasikkentouka-22|
+kc-wrap-holder|KC ラップ&ペーパーホルダーDX|||https://www.amazon.co.jp/dp/B007T8C9PK?tag=lasikkentouka-22|
+pearl-rice-bin|パール金属 米びつ 5kg|||https://www.amazon.co.jp/dp/B01COWXBOI?tag=lasikkentouka-22|
+miuphro-laundry-net|Miuphro 洗濯ネット 6枚セット|||https://www.amazon.co.jp/dp/B07PZC9JFK?tag=lasikkentouka-22|
+compression-pouch|圧縮トラベルポーチ|||https://www.amazon.co.jp/dp/B07Z7Q2C1M?tag=lasikkentouka-22|
+3m-floor-mop|3M フロアモップ|||https://www.amazon.co.jp/dp/B07XHKJQBR?tag=lasikkentouka-22|
+risu-bath-chair|リス 風呂椅子250|||https://www.amazon.co.jp/dp/B005GNT07K?tag=lasikkentouka-22|
+promart-measure|プロマート ルーバンミニメジャー 2m|||https://www.amazon.co.jp/dp/B001WHMGSO?tag=lasikkentouka-22|
+panasonic-nanocare|パナソニック ナノケア EH-NA99|||https://www.amazon.co.jp/dp/B073WC9Y1B?tag=lasikkentouka-22|
+national-ear-trimmer|ナショナル 耳毛カッター ER402P|||https://www.amazon.co.jp/dp/B0000C9H8C?tag=lasikkentouka-22|
+kiya-nail-clipper|木屋 爪切り|||https://www.amazon.co.jp/dp/B001K7HVTK?tag=lasikkentouka-22|
+cio-charger|CIO Mate Charger003 20W|||https://www.amazon.co.jp/dp/B0CZKX7W9L?tag=lasikkentouka-22|
+voltme-battery|VOLTME 薄型モバイルバッテリー 10000mAh|||https://www.amazon.co.jp/dp/B0DLNYQJ12?tag=lasikkentouka-22|
+abrasus-wallet|アブラサス 薄い財布（ボルドー）||||
+takeo-stand-collar-coat|TAKEO KIKUCHI スタンドカラーコート||||
+takeo-p-coat|TAKEO KIKUCHI Pコート（ネイビー）||||
+magna-cutlery|MAGNA カトラリー 4点セット|||https://www.amazon.co.jp/dp/B01MR0HVF5?tag=lasikkentouka-22|
+captain-stag-mill|キャプテンスタッグ セラミックコーヒーミル|||https://www.amazon.co.jp/dp/B01KWSX8BW?tag=lasikkentouka-22|
+logos-egg-holder|ロゴス トレックエッグホルダー|||https://www.amazon.co.jp/dp/B0078S6XXA?tag=lasikkentouka-22|
+soto-slide-torch|ソト スライドガストーチ ST-480|||https://www.amazon.co.jp/dp/B004WMPFWA?tag=lasikkentouka-22|
+solo-stove|ソロストーブ|||https://www.amazon.co.jp/dp/B008OYOCV2?tag=lasikkentouka-22|
+primus-easycook|プリムス イージークックNS ソロセットM|||https://www.amazon.co.jp/dp/B00JL6MW00?tag=lasikkentouka-22|
+helinox-chair-one|ヘリノックス チェアワン|||https://www.amazon.co.jp/dp/B007LWI6MO?tag=lasikkentouka-22|
+silky-pocketboy|シルキー ポケットボーイ カーブ|||https://www.amazon.co.jp/dp/B073XJLXMW?tag=lasikkentouka-22|
+ueda-shoji-book|植田正治作品集|||https://www.amazon.co.jp/dp/4309277284?tag=lasikkentouka-22|
+black-box-mrchildren|BLACK BOX -unpainted face of Mr.Children-|||https://www.amazon.co.jp/dp/4865061312?tag=lasikkentouka-22|
+katsuma-framework|勝間和代のビジネス頭を創る7つのフレームワーク力|||https://www.amazon.co.jp/dp/4887596391?tag=lasikkentouka-22|
 """
 
 # お気に入りのもの。ここに載せた分だけ picks.html に出る。
@@ -171,29 +211,35 @@ USES = """
   空気|blueair-3250i
   あかり|tapo-l530e
 家具|FURNITURE|bed|
-  寝具|simmons-mattress
-  収納|uciy-hanging-storage
+  寝具|simmons-mattress,muji-bed-frame,tansu-mattress,tempur-neck-pillow
+  収納|uciy-hanging-storage,heian-tension-rod,trusco-danboard
+  机まわり|bauhutte-arancia,ergotron-lx,lesmo-station,bluelounge-cablebox,ottostyle-table
 台所用品|KITCHEN|bowl|
   炊く|donabe,staub-gohan
   焼く|sutto-pan
-  量る・しまう|kai-measuring-cup,rice-container
+  道具|tfal-tools
+  お茶とコーヒー|hario-kyusu,wahei-campana-kettle
+  量る・しまう|kai-measuring-cup,rice-container,pearl-rice-bin,kc-wrap-holder
 服|APPAREL|shirt|
   部屋着|gelato-pique-pajamas
-  アウター|ships-ma1,glr-carreman-cardigan,glr-tailored-jacket,reservoir-zip-parka,ut-outlast-cardigan
+  アウター|takeo-stand-collar-coat,takeo-p-coat,ships-ma1,glr-carreman-cardigan,glr-tailored-jacket,reservoir-zip-parka,ut-outlast-cardigan
   トップス|ut-sea-island-tee,glr-oxford-shirt,ships-cashmere-knit,ships-milano-rib-tee,ut-outlast-shirt
   ボトムス|ships-easy-pants,glr-olmai-pants,glr-smart-leg-pants
   ふだん着|united-tokyo
   きちんとした服|suit-shirt
   靴|camper-pix,adidas-grand-court,adidas-advancourt,running-shoes
-  手袋|tnf-etip-glove
+  手袋と財布|tnf-etip-glove,abrasus-wallet
   かばん|porter-lift-shoulder,gregory-sacoche,nanga-eco-bag,clipa-2
   傘|kizawa-umbrella,ogawa-parasol
 日用品|HOUSEHOLD|washer|
-  洗剤と柔軟剤|attack-zero,iroka-softener
-  持ち歩く|wetty-oshibori
+  洗濯|attack-zero,iroka-softener,miuphro-laundry-net
+  掃除と風呂|3m-floor-mop,risu-bath-chair
+  道具|promart-measure
+  持ち歩く|wetty-oshibori,compression-pouch
 からだのケア|BODY CARE|bath|
   歯|oral-b-io9
-  ひげと身だしなみ|bulldog-razor,panasonic-nose-trimmer
+  髪|panasonic-nanocare
+  ひげと身だしなみ|bulldog-razor,panasonic-nose-trimmer,national-ear-trimmer,kiya-nail-clipper
   肌|vaseline,hatomugi-lotion
   ほぐす・温める|kassa,sennen-kyu
   くすり|hyakudoku-kudashi
@@ -204,6 +250,8 @@ USES = """
   ペン|waterman
 デジタルツール|DIGITAL|laptop|
   パソコンとスマホ|iphone,mac
+  モニタ|lg-27ul500
+  充電|cio-charger,voltme-battery
   入力機器|logicool-mouse
   音|airpods-4
   身につけるもの|fitbit-air
@@ -214,10 +262,14 @@ USES = """
   おかね|money-forward
 趣味用品|HOBBY|tent|
   キャンプ道具|trangia-mestin,nemo-atom-2p,stellaridge-1,downhugger-800,field-hopper
-  キャンプの台所|iska-cooler,ti-tongs,epi-sierra-cup
-  座る・敷く|helinox-ground-chair,whatnot-chair,geertop-mat,ogawa-fire-blanket
-  ナイフ|opinel-8,mora-companion
+  キャンプの台所|iska-cooler,ti-tongs,epi-sierra-cup,magna-cutlery,captain-stag-mill,logos-egg-holder,primus-easycook
+  火|solo-stove,soto-slide-torch
+  座る・敷く|helinox-chair-one,helinox-ground-chair,whatnot-chair,geertop-mat,ogawa-fire-blanket
+  刃物|opinel-8,mora-companion,silky-pocketboy
   カメラ|ricoh-gr3
+本|BOOKS|book|
+  写真と音楽|ueda-shoji-book,black-box-mrchildren
+  考え方|katsuma-framework
 可愛いもの|CUTE|bird|
   ハシビロコウ|shoebill-figure,shoebill-cup
   お守りと置物|koami-frog,danboard,rutile-quartz,sean-tissue-case
