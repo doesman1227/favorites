@@ -5,6 +5,7 @@
       "slug": "washer",
       "title": "パナソニック Cuble NA-VG730（ドラム式洗濯機）",
       "memo": "洗って乾かすまでが一度で終わる。干す工程が消えた。",
+      "again": true,
       "use": "家電",
       "sub": "洗濯"
     },
@@ -12,6 +13,7 @@
       "slug": "blender",
       "title": "ブラウン マルチクイック1 MQ100（ブレンダー）",
       "memo": "準備と片付けが軽いので、使う回数が落ちない。",
+      "again": true,
       "use": "家電",
       "sub": "調理"
     },
@@ -20,6 +22,7 @@
       "title": "SHARP KN-HW10E-B",
       "url": "https://jp.sharp/hotcook/products/knhw10e/",
       "memo": "自動調理鍋。材料を入れて放っておける。ここも手間を引き受けてくれる側。",
+      "again": true,
       "use": "家電",
       "sub": "調理"
     },
@@ -28,6 +31,7 @@
       "title": "シモンズのマットレス（シングル）",
       "url": "https://www.simmons.co.jp/",
       "memo": "いちばん気に入っている家具。シングルなので、もう少し大きいものに替えたい。",
+      "again": true,
       "use": "家具",
       "sub": "寝具"
     },
@@ -36,6 +40,7 @@
       "title": "ジェラートピケのパジャマ",
       "url": "https://gelatopique.com/",
       "memo": "着ると調子がいい。肌ざわりで選んでいる。",
+      "again": true,
       "use": "服",
       "sub": "部屋着"
     },
@@ -43,6 +48,7 @@
       "slug": "running-shoes",
       "title": "ナイキ ストラクチャー 26",
       "memo": "よく歩くので、靴は履き心地から選ぶ。",
+      "again": true,
       "use": "服",
       "sub": "靴"
     },
@@ -159,6 +165,7 @@
       "title": "ウォーターマンのボールペン",
       "url": "https://www.waterman.com/",
       "memo": "いま使っているペン。",
+      "again": true,
       "use": "文房具",
       "sub": "ペン"
     },
@@ -181,6 +188,7 @@
       "title": "ロジクールのマウス",
       "url": "https://www.logicool.co.jp/ja-jp/shop/c/mice",
       "memo": "手に合っている。毎日触るものほど差が出る。",
+      "again": true,
       "use": "デジタルツール",
       "sub": "入力機器"
     },
@@ -189,6 +197,7 @@
       "title": "AirPods 4",
       "url": "https://www.apple.com/jp/airpods/",
       "memo": "歩きながら聴く、話す。散歩とAIとの対話が習慣なので効く。",
+      "again": true,
       "use": "デジタルツール",
       "sub": "音"
     },
@@ -197,6 +206,7 @@
       "title": "Google Fitbit Air",
       "url": "https://store.google.com/jp/category/watches_trackers?hl=ja",
       "memo": "身につけるものだが、役割は体の状態を見ること。",
+      "again": true,
       "use": "デジタルツール",
       "sub": "身につけるもの"
     },
@@ -226,6 +236,7 @@
       "title": "YouTube Premium",
       "url": "https://www.youtube.com/premium",
       "memo": "よく観ている。",
+      "again": true,
       "use": "サービス",
       "sub": "動画"
     },
@@ -234,6 +245,7 @@
       "title": "Netflix",
       "url": "https://www.netflix.com/jp/",
       "memo": "よく観ている。",
+      "again": true,
       "use": "サービス",
       "sub": "動画"
     },
@@ -242,6 +254,7 @@
       "title": "U-NEXT",
       "url": "https://video.unext.jp/",
       "memo": "契約しているが、観る習慣になっていない。",
+      "again": true,
       "use": "サービス",
       "sub": "動画"
     },
@@ -250,6 +263,7 @@
       "title": "Amazon Prime Music",
       "url": "https://www.amazon.co.jp/music/prime",
       "memo": "探さずに流せる。部屋で過ごす時間の背景として。",
+      "again": true,
       "use": "サービス",
       "sub": "音楽"
     },
@@ -258,6 +272,7 @@
       "title": "Money Forward",
       "url": "https://moneyforward.com/",
       "memo": "資産を一か所で可視化する。見続けないようにしている。",
+      "again": true,
       "use": "サービス",
       "sub": "おかね"
     },
@@ -266,6 +281,7 @@
       "title": "トランギア メスティン",
       "url": "https://trangia.se/en/product-category/mess-tins/",
       "memo": "キャンプ用の飯ごう。",
+      "again": true,
       "use": "趣味用品",
       "sub": "キャンプ道具"
     },
@@ -274,6 +290,7 @@
       "title": "ニーモ アトム 2P（専用フットプリント付き）",
       "url": "https://nemoequipment.jp/collections/tent-and-shelters-tents",
       "memo": "テント。",
+      "again": true,
       "use": "趣味用品",
       "sub": "キャンプ道具"
     },
@@ -282,6 +299,7 @@
       "title": "モンベル ステラリッジ テント1",
       "url": "https://webshop.montbell.jp/goods/disp_fo.php?product_id=1122648",
       "memo": "テント。",
+      "again": true,
       "use": "趣味用品",
       "sub": "キャンプ道具"
     },
@@ -289,6 +307,7 @@
       "slug": "downhugger-800",
       "title": "モンベル アルパイン ダウンハガー 800 #1",
       "memo": "寝袋。",
+      "again": true,
       "use": "趣味用品",
       "sub": "キャンプ道具"
     },
@@ -297,6 +316,7 @@
       "title": "ソト フィールドホッパー",
       "url": "https://soto.shinfuji.co.jp/products/st-630/",
       "memo": "折りたたみのテーブル。",
+      "again": true,
       "use": "趣味用品",
       "sub": "キャンプ道具"
     },
@@ -305,6 +325,7 @@
       "title": "RICOH GR III",
       "url": "https://www.ricoh-imaging.co.jp/japan/products/gr-3/",
       "memo": "カメラ。",
+      "again": true,
       "use": "趣味用品",
       "sub": "カメラ"
     },
