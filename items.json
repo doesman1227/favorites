@@ -929,6 +929,41 @@
       "memo": "目の前の景色に、情報や記録が重なる体験をしてみたい。",
       "use": "デジタルツール",
       "sub": "身につけるもの"
+    },
+    {
+      "slug": "na-sx80",
+      "title": "パナソニック ななめドラム洗濯乾燥機 NA-SX80PCL",
+      "use": "家電",
+      "sub": "洗濯",
+      "url": "https://panasonic.jp/wash/products/NA-SX80PCL.html"
+    },
+    {
+      "slug": "braun-mq10001",
+      "title": "ブラウン マルチクイック1 ハンドブレンダー MQ10001MWH",
+      "use": "家電",
+      "sub": "調理",
+      "url": "https://www.braunhousehold.com/ja-jp/p/maruchikuitsuku-1-maruchikuitsuku-1-handoburenda-mq10001mwh/MQ10001MWH.html"
+    },
+    {
+      "slug": "shark-wv280j",
+      "title": "Shark EVOPOWER W35 ハンディクリーナー WV280J",
+      "use": "家電",
+      "sub": "掃除",
+      "url": "https://www.sharkninja.jp/products/wv280j"
+    },
+    {
+      "slug": "ew-nj80",
+      "title": "パナソニック ジェットウォッシャー ナノクレンズ EW-NJ80",
+      "use": "からだのケア",
+      "sub": "歯",
+      "url": "https://panasonic.jp/teeth/products/EW-NJ80.html"
+    },
+    {
+      "slug": "sony-rx1r3",
+      "title": "ソニー RX1R III（DSC-RX1RM3）",
+      "use": "趣味用品",
+      "sub": "カメラ",
+      "url": "https://www.sony.jp/cyber-shot/products/DSC-RX1RM3/"
     }
   ],
   "uses": [
